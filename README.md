@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived and superseded.** The current open-source
+> Nyquest compression engine lives at
+> [Nyquest-ai/nyquest-rust-fullstack-3.2.0](https://github.com/Nyquest-ai/nyquest-rust-fullstack-3.2.0).
+
 <div align="center">
 
 <img src="logo.png" alt="Nyquest" width="160" style="border-radius:24px;margin-bottom:1rem;" />
